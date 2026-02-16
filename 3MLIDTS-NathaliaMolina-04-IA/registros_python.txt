@@ -1,0 +1,9 @@
+==============================
+FECHA: 15/02/2026 21:47:21
+NOMBRE: Nathalia Molina Espinosa
+EDAD: 20
+ESTATURA: 1.59
+TELEFONO: 9651063242
+GENERO: Femenino
+==============================
+
